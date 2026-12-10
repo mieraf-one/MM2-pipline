@@ -17,6 +17,7 @@
 (RENAME-COMMON t16 (Inheritance (var 0) (var 5)) (Likes (var 5) (var 3)))
 (RENAME-COMMON t17 (A (var 0) (var 3) (var 4)) (B (var 3) (var 4) (var 2)))
 (RENAME-COMMON t18 (A (var 0) (var 2)) (B (var 4) (var 7)))
+
 (RENAME-COMMON t19 (A (var 2) (var 9)) (B (var 9) (C (var 9) (var 1))))
 (RENAMED-COMMON p1 (Inheritance (var 0) (var 1)) (Inheritance (var 3) (var 2)))
 (RENAMED-COMMON t1 (Inheritance (var 0) (var 1)) (Inheritance (var 3) (var 2)))
