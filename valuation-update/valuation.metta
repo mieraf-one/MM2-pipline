@@ -1,10 +1,3 @@
-; (valuation p1 (Inheritance $a (Evaluation $b (like (we $c) $d))))
-; (FACT (Inheritance ela (Evaluation human (like (we coffee) ethiopia))))
-
-
-(valuation p2 (Inheritance ela man))
-(FACT (Inheritance ela man))
-
 (exec (f001)
     (, (DEF valuation-fn $valuation-fn-p $vf-t))
     (O 
